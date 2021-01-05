@@ -1,6 +1,6 @@
 The program models the growth of the company.
 
-The simulation has the following features:
+## Stage 1 Requirements:
 * When the program starts, it should ask the user how long the simulation will run for. (In months or years).
 * Trainees, which are randomly generated at regular intervals. (By default, 20-30 new trainees are generated every month after the 2nd month.)
 * Training centres, which are generated at regular intervals. (By default, 1 new training centre is generated every 2 months.)
@@ -18,3 +18,21 @@ The simulation has the following features:
     * Number of trainees in training
     * Number of trainees on the waiting list
 
+## Stage 2 Requirements:
+* Richard will now check centres each month. If a centre has under 25 trainees, it will close.
+    * The trainees in the closed training centre will be randomly moved to another suitable centre.
+* The simulation will now offer a choice of output modes:
+    1. The output is shown every month.
+    2. Output is only shown at the end of the simulation.
+* When a new Trainee is created, they are randomly assigned a new course type, which can be one of the following: Java, C#, Data, DevOps or Business.
+* When a new centre is opened, one of the following will be randomly chosen:
+    1. **Training Hub**: If this centre is chosen, 3 of them can be opened. Can train a maximum of 100 trainees.
+    2. **Bootcamp**: For the Richard check, this centre can remain open for up to 3 months rather than just 1. Only 2 Bootcamps can exist at any one time. Can train a maximum of 500 trainees.
+    3. **Tech Centre**: Only teaches one course per centre - therefore can only hold trainees of that course type. Can train a maximum of 200 trainees.
+* The simulation should now report on the following: 
+    * The simulation should report on the following:
+    * Number of open centres (breakdown for each type)
+    * Number of closed centres (breakdown for each type)
+    * Number of full centres (breakdown for each type)
+    * Number of trainees currently training (breakdown for each type)
+    * Number of trainees on the waiting list (breakdown for each type)
