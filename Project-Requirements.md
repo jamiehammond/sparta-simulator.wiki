@@ -27,7 +27,7 @@ The program models the growth of the company.
 * When a new Trainee is created, they are randomly assigned a new course type, which can be one of the following: Java, C#, Data, DevOps or Business.
 * When a new centre is opened, one of the following will be randomly chosen:
     1. **Training Hub**: If this centre is chosen, 3 of them can be opened. Can train a maximum of 100 trainees.
-    2. **Bootcamp**: For the Richard check, this centre can remain open for up to 3 months rather than just 1. Only 2 Bootcamps can exist at any one time. Can train a maximum of 500 trainees.
+    2. **Bootcamp**: For the Richard check, this centre can remain open for 3 months rather than just 1. Only 2 Bootcamps can exist at any one time. Can train a maximum of 500 trainees.
     3. **Tech Centre**: Only teaches one course per centre - therefore can only hold trainees of that course type. Can train a maximum of 200 trainees.
 * The simulation should now report on the following: 
     * The simulation should report on the following:
