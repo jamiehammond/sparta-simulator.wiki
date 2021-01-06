@@ -6,6 +6,7 @@
 3. Create new branch using issue title (eg. Issue title: Assigner Bug Fix -> branch name: assigner-bug-fix)
 4. Pull in the new branch from **dev** branch.
 5. Move the issue to the most recent status whenever there is progress!
+>Whenever you create a public method in the class, update the issue and put the method fingerprint (e.g static(if it's static) ReturnedObjectType methodName(); -> static int getMonth();)
 6. When the issue is solved, close the issue. (automation will move it to "DONE").
 7. Commit the changes with a descriptive comment as: "Issue #44 has been solved." (#44 being the issue id)"
 8. Push the changes to current issue's branch.
