@@ -20,13 +20,13 @@
 (optional) - The title should also include the name of the class you request the enhancement for.
 2. BODY - We are trying to follow the user story format, but when that is not possible due to the nature of request, try to make it as clear as possible.
 
-## ISSUE EXEMPLE
+## ISSUE EXAMPLE
 TITLE - Centre Factory <p>
-BODY - We need a center factory which will create objects that inherit from Center.java. 
+BODY - We need a centre factory which will create objects that inherit from Centre.java. 
 > METHODS NEEDED: _(always talking about the public method, specify if it has to be static)_
 >
-> static Centre getCenter(TypeCenter);
+> static Centre getCentre(TypeCentre);
 >
->TypeCenter.java is an enum class containg the possible types of centres.
+>TypeCentre.java is an enum class containing the possible types of centres.
 >
 >Centre is a abstract base class.
