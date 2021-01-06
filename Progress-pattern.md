@@ -13,7 +13,7 @@
 9. Create a pull request to **dev** branch. (should look like: base: dev - compare to: assigner-bug-fix)
 10. Put a relevant pull request title, and optionally write a descriptive comment.
 11. DO NOT AUTOMATICALLY MERGE YOURSELF! The scrum master is going to review the code and merge it to **dev** branch.
-##  Scrum master only - delete issue's branch after merging to **dev**
+##  Scrum master only - delete issues branch after merging to **dev**
 ***
 **ISSUES**
 1. TITLE - relevant and short!
