@@ -47,7 +47,7 @@ The program models the growth of the company.
     * If they don't meet their requirement within a year, they are labelled as unhappy and leave the program. If they do, they are labelled as happy and come back next year with the same requirements.
 - Last statistic for the output of the program will be the no. of happy & unhappy clients.
 
-# Ben - Client Class
+### Ben - Client Class
 * LinkedList<ClientRequirements> requirements
 * ArrayList<Trainee> hiredTrainees
 * boolean isHappy (happy until checkRequirements)
@@ -56,7 +56,7 @@ The program models the growth of the company.
 * Method to accept trainees
 * Method to check requirements
 
-# Timin - ClientRequirements Class
+### Timin - ClientRequirements Class
 * LocalDate startDate
 * CourseType courseType
 * int traineesToHire (15-30 put these in Settings as CLIENT_HIRE_MIN & CLIENT_HIRE_MAX)
@@ -64,13 +64,13 @@ The program models the growth of the company.
 * public ClientRequirements(...){}
 * getters&setters
 
-# Asakar - Company Class
+### Asakar - Company Class
 * ArrayList<Client> for clients
 * LinkedList<Trainee> for the bench
 * Method to return no. of trainees on a given CourseType from the Bench
 
-# Jamie - Trainee Class
+### Jamie - Trainee Class
 * LocalDate trainingStartDate
 * boolean hasGraduated
 
-# Andrei - JSON Exporter
+### Andrei - JSON Exporter
