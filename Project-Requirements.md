@@ -58,7 +58,7 @@ The program models the growth of the company.
 
 ### Timin - ClientRequirements Class
 * LocalDate startDate
-* CourseType courseType
+* CourseType courseType - needs to be randomized in the constructor (see Trainee.java for example)
 * int traineesToHire (15-30 put these in Settings as CLIENT_HIRE_MIN & CLIENT_HIRE_MAX)
 * boolean completed
 * public ClientRequirements(...){}
