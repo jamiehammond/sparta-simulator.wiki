@@ -36,3 +36,41 @@ The program models the growth of the company.
     * Number of full centres (breakdown for each type)
     * Number of trainees currently training (breakdown for each type)
     * Number of trainees on the waiting list (breakdown for each type)
+
+## Stage 3 Requirements:
+
+* If a trainee has been in training for over 1 year, they are moved to the bench.
+* After 1 year, clients are created.
+    * They have 2 fields - a CourseType that they're looking for, and a number of trainees that they require.
+    * No. of trainees is greater than 15. Choose our own upper limit. Random.
+    * Every month, the client will take a random number of trainees from the bench only. They will only take trainees of their own type.
+    * If they don't meet their requirement within a year, they are labelled as unhappy and leave the program. If they do, they are labelled as happy and come back next year with the same requirements.
+- Last statistic for the output of the program will be the no. of happy & unhappy clients.
+
+# Ben - Client Class
+* LinkedList<ClientRequirements> requirements
+* ArrayList<Trainee> hiredTrainees
+* boolean isHappy (happy until checkRequirements)
+* public Client(...){}
+* Method to return ClientRequirements
+* Method to accept trainees
+* Method to check requirements
+
+# Timin - ClientRequirements Class
+* LocalDate startDate
+* CourseType courseType
+* int traineesToHire (15-30 put these in Settings as CLIENT_HIRE_MIN & CLIENT_HIRE_MAX)
+* boolean completed
+* public ClientRequirements(...){}
+* getters&setters
+
+# Asakar - Company Class
+* ArrayList<Client> for clients
+* LinkedList<Trainee> for the bench
+* Method to return no. of trainees on a given CourseType from the Bench
+
+# Jamie - Trainee Class
+* LocalDate trainingStartDate
+* boolean hasGraduated
+
+# Andrei - JSON Exporter
